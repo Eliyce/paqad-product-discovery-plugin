@@ -36,6 +36,7 @@ without asking again.
 |---|---|
 | Ask about the product: what it is, what it does, how something works today | ask |
 | Shape an idea, a problem or a change into tickets or another sensible outcome | discover |
+| Copy the module docs to a doc store (Confluence, SharePoint or Google Drive) | copy-docs |
 
 When the user asks to get an existing ticket ready, to estimate effort or to plan upcoming work,
 say this once, word for word, and route nowhere else:

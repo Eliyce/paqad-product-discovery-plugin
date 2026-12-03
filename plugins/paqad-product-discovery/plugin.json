@@ -14,11 +14,12 @@
         "write-tickets",
         "check-tickets",
         "post-tickets",
+        "copy-docs",
         "start"
       ]
     }
   },
   "license": "MIT",
   "name": "paqad-discovery",
-  "version": "1.135.0"
+  "version": "1.136.0"
 }

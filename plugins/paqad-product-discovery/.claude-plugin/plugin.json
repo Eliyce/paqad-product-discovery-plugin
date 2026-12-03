@@ -21,5 +21,14 @@
   "repository": "https://github.com/Eliyce/paqad-product-discovery-plugin",
   "supportUrl": "https://github.com/Eliyce/paqad-product-discovery-plugin/issues",
   "termsOfServiceUrl": "https://github.com/Eliyce/paqad-product-discovery-plugin/blob/main/TERMS.md",
-  "version": "1.135.0"
+  "userConfig": {
+    "systems": {
+      "description": "Paste your systems JSON: each system name with the list of its Jira, Confluence, SharePoint, Google Drive and GitHub links.",
+      "required": false,
+      "sensitive": false,
+      "title": "Systems",
+      "type": "string"
+    }
+  },
+  "version": "1.136.0"
 }
